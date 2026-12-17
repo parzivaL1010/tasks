@@ -1,0 +1,63 @@
+body{
+    background-color: #0a0a0a;
+    color: #ffffff;
+}
+
+
+
+.header{
+    width: 700px;
+    margin: 0 auto;
+    border-radius: 50px;
+    padding: 20px;
+    text-align: center;
+    background-color: #570303cc;
+}
+
+.container{
+    background-color: #3a3030;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    width: 700px;
+    margin: 0 auto;
+}
+.container table{
+    margin: 0 auto;
+    padding: 10px;
+    color: #fcfcfc;
+}
+.container table th{
+    padding: 10px;
+    background-color: #e40f0fcc;
+}
+.container table td{
+    padding: 10px;
+    background-color: #cc7d7d;
+}
+
+.profile img{
+    width: 170px;
+    height: 170px;
+    border-radius: 20px;
+    margin: 0 auto;
+
+}
+
+.projects{
+    background-color: #570303cc;
+    border-radius: 20px;
+}
+
+.footer{
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 50px;
+    padding: 20px;
+    text-align: center;
+    background-color: #570303cc;
+}
+
+.container a{
+    color: #ff0000;
+}
